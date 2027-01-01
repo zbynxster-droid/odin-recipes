@@ -10,6 +10,7 @@ button {
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
   font-size: 20px;
   display: inline-block;
+  margin-bottom: 6px;
 }
 a {
   text-decoration: none; /* Removes the underline */
@@ -17,6 +18,6 @@ a {
   background-color: transparent;
 }
 div {
-  margin: 0 6px;
+
   text-align: center;
 }
